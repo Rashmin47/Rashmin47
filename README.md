@@ -1,3 +1,4 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Rashmin47&theme=0)](https://git-wrapped.com/profiles/Rashmin47)
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=rashmin47.rashmin47" />
 
 <h1 align="center">
